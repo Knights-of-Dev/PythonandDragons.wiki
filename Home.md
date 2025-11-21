@@ -13,4 +13,4 @@ import PythonandDragons as PaD
 
 [[Roll function|Roll]]
 
-//[[Makechar function|Makechar]]
+<!-- [[Makechar function|Makechar]] -->
