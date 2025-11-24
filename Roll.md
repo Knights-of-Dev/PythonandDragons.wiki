@@ -3,6 +3,6 @@
 ```python
 #number represents a interger greater then 1
 
-Print(PaD.roll(number))
+PaD.roll(number, modifier)
 ```
 Gives a random number between 1 and number
