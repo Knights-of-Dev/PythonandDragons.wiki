@@ -5,4 +5,4 @@
 
 PaD.roll(number, modifier)
 ```
-Gives a random number between 1 and number
+returns a random number between 1 and number. Then modifier is added to the value.
